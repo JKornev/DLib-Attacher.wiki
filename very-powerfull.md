@@ -1,0 +1,1 @@
+thanks!!this code very cool,very powerfull, can you support to x64?
